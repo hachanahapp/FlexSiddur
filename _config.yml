@@ -1,0 +1,7 @@
+title: FlexSiddur
+description: A siddur that knows what day it is. Ashkenaz, Sefard and Edot HaMizrach for iPhone, iPad and Apple Watch.
+lang: en
+theme: jekyll-theme-minimal
+# Replace hachanahapp, and if you use a custom domain set url to it and baseurl to "".
+url: https://hachanahapp.github.io
+baseurl: /FlexSiddur
