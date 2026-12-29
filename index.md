@@ -28,7 +28,7 @@ Ashkenaz, Sefard or Edot HaMizrach, with English beside every line. Davening som
 Shva na and kamatz katan marked in the color or style you choose. Transliteration in four pronunciations (Israeli/Sephardi, Ashkenazi, Litvish/Yeshivish, Chassidish), for everything, just the responses, or only what you're learning. Leading mode turns the repetition into a chazan's script, with the congregation's parts marked.
 
 ## Just the text
-Full screen hides everything but the prayers. Tap low on the page to turn it, or let smooth auto scroll keep pace with you. Night mode, from the moon, puts light text on black for a dark shul, and you choose whether full screen opens in day, night, or as you last left it. Text goes up to 120 pt, and the page can be sepia throughout the app.
+Full screen hides everything but the prayers. Tap low on the page to turn it, or let smooth auto scroll keep pace with you, pausing where the congregation waits for the chazzan. Night mode, from the moon, puts light text on black for a dark shul, and you choose whether full screen opens in day, night, or as you last left it. Text goes up to 120 pt, and the page can be sepia throughout the app.
 
 <p>
   <img src="assets/full-screen-sepia.png" alt="Full screen on a sepia page, with only the Amidah text and two small buttons" width="30%">
@@ -39,6 +39,7 @@ Full screen hides everything but the prayers. Tap low on the page to turn it, or
 ## Other features include
 - Apple Watch app: today's insertions and the congregation's answers
 - Jump to Barechu, Kedusha or Modim D'Rabbanan in one tap
+- Davening alone? One tap leaves out what needs a minyan: Kaddish, Barechu, the repetition and the Torah reading
 - Birkat HaMazon and the brachot before and after eating, with today's additions and links to what to say afterwards
 - Asher Yatzar in your nusach's wording
 - The weekly parasha and your daily Yomi learning (Daf Yomi, Rambam and more) on the main screen, each a tappable Sefaria link
