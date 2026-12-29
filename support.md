@@ -22,6 +22,10 @@ Questions, bug reports or feature requests: please [open an issue](https://githu
 
 **Auto scroll waits for the chazzan.** Auto scroll stops for a few seconds at Barechu, the Kedusha, Modim D'Rabbanan and each Kaddish, and three times as long before "Hashem Elokeichem Emet" and the repetition. Tap Continue to go on at once. Turn it off or change the wait in Settings ▸ Auto Scroll. It doesn't wait when you are davening alone or leading.
 
+**Comparing nusachim.** To see how another nusach says a prayer, tap Aa at the top of a service and choose Compare with another nusach. Words only you say are orange, and words only the other nusach says are teal. Tap a marked word to see both versions; the arrows at the bottom go to the previous or next difference. Paragraphs only the other nusach says appear as a chip you can open. Choose Inline (one paragraph) or Both Versions (yours and theirs; side by side on iPad). Vowel and spelling differences are not counted. It's a way to learn, and is off when you are davening alone or leading.
+
+**In Israel or outside it.** Settings ▸ Location ▸ Where You Are follows your location automatically: one or two days of Yom Tov, Tal U'Matar and other insertions change with it. Choose In Israel or Outside Israel there to set it yourself.
+
 **Full screen and night mode.** The arrows button at the top of a service opens full screen. Tap the lower part of the page to turn it, the moon for night mode (the sun turns it back), and the X to leave. In Settings ▸ Full Screen you can choose whether it opens in day, night or as you last left it, and turn off tap to turn pages.
 
 **The app in Hebrew.** Menus, settings and instructions follow your iPhone's language. To use Hebrew for FlexSiddur alone, open the Settings app ▸ Apps ▸ FlexSiddur ▸ Language.
