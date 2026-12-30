@@ -18,6 +18,8 @@ Questions, bug reports or feature requests: please [open an issue](https://githu
 
 **Leading mode.** The microphone button at the top of a service turns Leading on or off. In the repetition it marks what the congregation says, and in indigo what you and the congregation say together.
 
+**Where and how to bow.** Small purple marks in the text show where to bend the knees, bow, stand straight, and take three steps back at Oseh Shalom. They appear in the Amidah, Barechu, Kaddish and Aleinu. To learn how each bow is done, turn on Settings ▸ Reading Aids ▸ Explain How to Bow. For example, at Modim you bow from the waist without bending the knees, but in the first blessing of the Amidah you bend the knees first. Turn the marks off with Mark Where to Bow. Customs differ, so please ask your rabbi about your own.
+
 **Davening alone.** At the top of each service, choose Alone instead of With a Minyan. The repetition, the Torah reading, Barechu, Kaddish, the chazzan's "Hashem Elokeichem Emet" and the 13 Middot in Tachanun are left out; Avinu Malkeinu, the Kedusha of the Shema blessings and Uva L'Tzion, and Selichot stay. The choice is for that service and for today only, so tomorrow's davening with a minyan is complete.
 
 **Auto scroll waits for the chazzan.** Auto scroll stops for a few seconds at Barechu, the Kedusha, Modim D'Rabbanan and each Kaddish, and three times as long before "Hashem Elokeichem Emet" and the repetition. Tap Continue to go on at once. Turn it off or change the wait in Settings ▸ Auto Scroll. It doesn't wait when you are davening alone or leading.
